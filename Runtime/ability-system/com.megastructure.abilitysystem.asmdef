@@ -1,0 +1,17 @@
+{
+    "name": "com.megastructure.abilitysystem",
+    "rootNamespace": "Megastructure.AbilitySystem",
+    "references": [
+        "GUID:6d946e60ac6c4357a7b4310a8c515555",
+        "GUID:8a2d60606350396418cb464978214ea2"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

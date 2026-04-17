@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60c84324d6a17a647ab8bd8d67e408d1, type: 3}
+  m_Name: InitPlayerStatsAbility
+  m_EditorClassIdentifier: 
+  abilityName: InitPlayerStatsAbility
+  activationType: 0
+  AbilityTags:
+    AssetTag: {fileID: 0}
+    CancelAbilitiesWithTags: []
+    BlockAbilitiesWithTags: []
+    ActivationOwnedTags: []
+    OwnerTags:
+      RequireTags: []
+      IgnoreTags: []
+    SourceTags:
+      RequireTags: []
+      IgnoreTags: []
+    TargetTags:
+      RequireTags: []
+      IgnoreTags: []
+  Cost: {fileID: 0}
+  Cooldown: {fileID: 0}
+  InitialisationGEs:
+  - {fileID: 11400000, guid: ca42ca9f663644c4b909ed04b9f2e8eb, type: 2}
+  - {fileID: 11400000, guid: e76cb929fc0e8d641b52ee9c2d0cda00, type: 2}
+  - {fileID: 11400000, guid: 9db82ed21a5b921459f787e22a9be050, type: 2}
+  - {fileID: 11400000, guid: 06f99bac5fa417a409088b97ecccc536, type: 2}
+  - {fileID: 11400000, guid: 301ce9f5dcb1e604480a45261c4df7b0, type: 2}

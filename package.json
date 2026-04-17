@@ -1,0 +1,20 @@
+{
+  "name": "com.megastructure.abilitysystem",
+  "displayName": "Gameplay Ability System",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "A Unity port of Unreal's GameplayAbilitySystem framework. Allows for the configuration and application of Abilities and GameplayEffects, and includes an integrated Attribute system as well as a base AbilityTask class for multi-frame abilities.",
+  "author": {
+    "name": "megastructure"
+  },
+  "dependencies": {
+    "com.megastructure.gameplaytags": "0.1.0"
+  },
+  "samples": [
+    {
+      "displayName": "Attributes and Effects",
+      "description": "Illustrates a minimal GAS setup, including examples for extending/customizing GAS features",
+      "path": "Samples~/AttributesAndEffects"
+    }
+  ]
+}

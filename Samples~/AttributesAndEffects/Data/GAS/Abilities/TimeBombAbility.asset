@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49163a6b0a4047e092716c8e5580e1f2, type: 3}
+  m_Name: TimeBombAbility
+  m_EditorClassIdentifier: 
+  abilityName: TimeBomb
+  activationType: 1
+  AbilityTags:
+    AssetTag: {fileID: 0}
+    CancelAbilitiesWithTags: []
+    BlockAbilitiesWithTags: []
+    ActivationOwnedTags: []
+    OwnerTags:
+      RequireTags: []
+      IgnoreTags: []
+    SourceTags:
+      RequireTags: []
+      IgnoreTags: []
+    TargetTags:
+      RequireTags: []
+      IgnoreTags: []
+  Cost: {fileID: 11400000, guid: 9da5e927cc6717649b3153ff3860e45f, type: 2}
+  Cooldown: {fileID: 11400000, guid: 81a6f47a1713265459994f5e5be89e97, type: 2}
+  initialDamageEffect: {fileID: 11400000, guid: 4034e07cd18f11c4ea722d47631e31a5, type: 2}
+  detonationEffect: {fileID: 11400000, guid: faf4f5ffdf678a948adab1200671d3d3, type: 2}
+  timeBombActiveTag: {fileID: 11400000, guid: 81daf0cb5c1c42b478a76073249847af, type: 2}
+  fuseTime: 2.5
